@@ -1,0 +1,1 @@
+<!DOCTYPE html> <html> <head> <meta charset="UTF-8"> <meta name="description" content="This is the first webpage I am building in html from scratch."> <meta name="author" content="Cody Carroll"> <title>Hello World</title> </head> <body> <h1>Hello World!</h1> <p>Welcome to my first webpage.</p> </body> </html>
